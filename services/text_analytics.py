@@ -1,7 +1,7 @@
 import base64
 from collections import Counter
 from io import BytesIO
-from typing import Any, Dict
+from typing import Dict
 
 import matplotlib.pyplot as plt
 from wordcloud import WordCloud
